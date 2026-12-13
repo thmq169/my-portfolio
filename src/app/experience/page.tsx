@@ -5,16 +5,23 @@ import Wrapper from '../../components/wrapper';
 const Experience = () => {
 	const experiences = [
 		{
-			company: 'ESOLLABS TECHNOLOGY SOLUTION JSC ',
+			company: 'NEWERA INC',
+			role: 'Frontend Engineer',
+			duration: '10/2026 - present',
+			image: '/images/newera.png',
+			link: 'https://newera.inc/',
+		},
+		{
+			company: 'ESOLLABS TECHNOLOGY SOLUTION JSC',
 			role: 'Software Engineer',
-			duration: '2024 - present',
+			duration: '04/2024 - 10/2026',
 			image: '/images/esollabs.png',
 			link: 'https://esollabs.com/',
 		},
 		{
 			company: 'ATOM SOLUTIONS',
 			role: 'Software Engineer',
-			duration: '2024 - present',
+			duration: '04/2024 - 10/2026',
 			image: '/images/atom.svg',
 			link: 'https://atomsolution.vn/',
 		},

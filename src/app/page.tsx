@@ -12,16 +12,16 @@ const services = [
 	{
 		image: '/images/erp.png',
 		alt: 'enterprise',
-		title: 'Enterprise Web Applications',
+		title: 'Micro-frontend Back-offices & Enterprise Web Applications',
 		description:
 			'Developing dynamic enterprise platforms with reusable UI components, advanced form systems, complex workflows, and API integrations.',
 	},
 	{
 		image: '/images/optimize-performance.jpg',
 		alt: 'performance',
-		title: 'Performance Optimization',
+		title: 'Performance & Reliability',
 		description:
-			'Improving application performance through efficient state management, optimized rendering, lazy loading, and clean code structure.',
+			'Improving performance and reliability through efficient state management, optimized rendering, real-time updates, mock-first development, and unit tests.',
 	},
 	{
 		image: '/images/frontend.png',
@@ -48,7 +48,14 @@ const ServiceCard = ({
 			<div className="relative min-w-[116px]">
 				<div className="absolute inset-0 bg-black/20 z-10" />
 
-				<Image loading='lazy'  src={image} alt={alt} width={116} height={311} className="h-full object-cover" />
+				<Image
+					loading="lazy"
+					src={image}
+					alt={alt}
+					width={116}
+					height={311}
+					className="h-full object-cover"
+				/>
 			</div>
 
 			<div className="py-4 pr-4">
@@ -68,25 +75,38 @@ export default function Home() {
 
 				<article className="flex flex-col gap-6 [&_span]:text-primary-200">
 					<p>
-						I am a Software Engineer with experience building scalable, responsive, and
-						user-centric web applications using <span>ReactJS</span>, <span>NextJS</span>, <span>TypeScript</span>, <span>Redux</span>, <span>Zustand</span>, and
-						modern frontend technologies. I enjoy creating dynamic UI systems, reusable component
-						architectures, and maintainable frontend solutions that can support complex business
-						workflows and large-scale applications.
+						I am a Software Engineer with 3.5+ years of experience building scalable, responsive,
+						and user-centric web applications using <span>ReactJS</span>, <span>NextJS</span>,{' '}
+						<span>TypeScript</span>, <span>Redux</span>, <span>Zustand</span>, and modern frontend
+						technologies. I enjoy creating dynamic UI systems, reusable component architectures, and
+						maintainable frontend solutions that can support complex business workflows and
+						large-scale applications.
 					</p>
 
 					<p>
-						My experience includes working with enterprise platforms, real-time data handling,
-						advanced form systems, API integrations, and performance optimization across different
-						environments. I focus not only on building interfaces, but also on improving user
-						experience, application scalability, code quality, and collaboration efficiency within
-						cross-functional teams.
+						Most of my work is in the <span>fintech</span> domain, on <span>e-wallet</span>,{' '}
+						<span>payment gateway</span>, and <span>multi-tenant</span> merchant platforms
+						integrated with <span>banking systems</span>. I have contributed to{' '}
+						<span>micro-frontend</span> back-offices built on a <span>host-and-remote</span>{' '}
+						architecture, developing business modules that are built and deployed independently and
+						loaded into a shared host shell. I have applied <span>feature flag</span> patterns,
+						using runtime flags to switch features per environment without redeploying, with
+						build-time flags as a fallback, together with role-based permissions that guard routes,
+						menus, and actions. I have also delivered settlement, reconciliation, and batch payout
+						flows, real-time updates, and form-heavy workflows.
+					</p>
+
+					<p>
+						I work closely with product owners, business analysts, solution designers, backend
+						engineers, and QA, from turning requirements into technical specifications to delivering
+						features to production.
 					</p>
 
 					<p>
 						Currently, I am passionate about learning new technologies and continuously improving my
 						engineering mindset. I am expanding my knowledge in <span>React Native</span> and{' '}
-						<span>NestJS</span> to strengthen both <span>mobile</span> and <span>backend</span> development skills.
+						<span>NestJS</span> to strengthen both <span>mobile</span> and <span>backend</span>{' '}
+						development skills.
 					</p>
 
 					<p>
