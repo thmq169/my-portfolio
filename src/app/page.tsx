@@ -75,7 +75,7 @@ export default function Home() {
 
 				<article className="flex flex-col gap-6 [&_span]:text-primary-200">
 					<p>
-						I am a Software Engineer with 3.5+ years of experience building scalable, responsive,
+						I am a Software Engineer with 3+ years of experience building scalable, responsive,
 						and user-centric web applications using <span>ReactJS</span>, <span>NextJS</span>,{' '}
 						<span>TypeScript</span>, <span>Redux</span>, <span>Zustand</span>, and modern frontend
 						technologies. I enjoy creating dynamic UI systems, reusable component architectures, and
